@@ -1,5 +1,5 @@
 # Introduction
-Welcome to the supporting documentation for Mentor Embedded Android on Xilinx Zynq UltraScale+ MPSoC platform. This page provides brief instructions on how to build and run Android on Xilinx Zynq UltraScale+ MPSoC boards. For more detailed documentation please refer to [TBD: Landing page on mentor.com](TBD) 
+Welcome to the supporting documentation for Mentor Embedded Android on Xilinx Zynq UltraScale+ MPSoC platform. This page provides brief instructions on how to build and run Android on Xilinx Zynq UltraScale+ MPSoC boards. 
 # Initializing Build Environment
 Please follow [AOSP: Establishing a Build Environment](https://source.android.com/source/initializing.html#setting-up-a-linux-build-environment) to initialize build environment depending on your build host and version of the Android you want to build. Please note that builds are tested with 64-bit Ubuntu LTS 14.04 hosts.
 In addition to the packages from the AOSP guide, please install the following for the SD card initialization scripts:               
