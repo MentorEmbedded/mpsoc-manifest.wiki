@@ -32,7 +32,7 @@ $ chmod a+x ~/bin/repo
 * Initialize repo client with URL for the manifest and branch specified:
 
     ```
-    $ repo init -u [TBD!!! fix link] https://github.com/MentorEmbedded/xilinx-manifest.git -b zynqmp-android_6.0.1 
+    $ repo init -u https://github.com/MentorEmbedded/mpsoc-manifest.git -b zynqmp-android_6.0.1 
     ```
 * The following branches are available to use with the "-b" flag:
 
@@ -59,12 +59,12 @@ $ chmod a+x ~/bin/repo
 
     ```
     $ tree vendor/xilinx/zynqmp/proprietary/
-vendor/xilinx/zynqmp/proprietary/
-├── lib64
-│   ├── libGLES_mali.so
-│   └── libGLES_mali.so_es1
-├── libGLES_mali.so
-└── libGLES_mali.so_es1
+    vendor/xilinx/zynqmp/proprietary/
+    ├── lib64
+    │   ├── libGLES_mali.so
+    │   └── libGLES_mali.so_es1
+    ├── libGLES_mali.so
+    └── libGLES_mali.so_es1
     ```
 
 # Build the code
