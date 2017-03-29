@@ -32,7 +32,7 @@ $ chmod a+x ~/bin/repo
 * Initialize repo client with URL for the manifest and branch specified:
 
     ```
-    $ repo init -u https://github.com/MentorEmbedded/mpsoc-manifest.git -b zynqmp-android_6.0.1 
+    $ repo init -u git://github.com/MentorEmbedded/mpsoc-manifest.git -b zynqmp-android_6.0.1 
     ```
 * The following branches are available to use with the "-b" flag:
 
