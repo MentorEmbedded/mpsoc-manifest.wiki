@@ -88,6 +88,8 @@ $ chmod a+x ~/bin/repo
     | zcu102-userdebug | Production version of Android for ZCU102 board with root access and debuggability |
     | zcu102_ozzy-eng | Development configuration of Android for ZCU102 with iVeia Ozzy FMC board |
     | zcu102_ozzy-userdebug | Production version of Android for ZCU102 board with iVeia Ozzy FMC with root access and debuggability |
+    | ultrazed_eg_iocc-eng | Development configuration of Android for Avnet UltraZed-EG SoM with IO Carrier Card |
+    | ultrazed_eg_iocc-eng | Production version of Android for Avnet UltraZed-EG SoM with IO Carrier Card with root access and debuggability |
 
 * Build the code:
 
@@ -96,7 +98,7 @@ $ chmod a+x ~/bin/repo
    ```
 
 # Preparing SD Card
-Run the following script to prepare bootable SD card. Use path to your SD card instead of **/dev/mmcblk0**. Use **zcu102** or **zcu102_ozzy** as second argument to specify which product subfolder in **out/target/product/** to use.
+Run the following script to prepare bootable SD card. Use path to your SD card instead of **/dev/mmcblk0**. Use **zcu102**, **zcu102_ozzy** or **ultrazed_eg_iocc** as a second argument to specify which product subfolder in **out/target/product/** to use.
 
 ```
 $ cd WORKING_DIRECTORY
@@ -105,7 +107,7 @@ $ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu102
 
 # Running the Build
 * Set boot mode of the board to "SD Boot". Insert SD card to the board.
-* Connect external monitor using DisplayPort for zcu102-* targets. Please note that DisplayPort must be connected before board power-on. External monitor should support 1920x1080 resolution.
+* Connect external monitor using DisplayPort for zcu102-* and ultrazed_eg_iocc-* targets. Please note that DisplayPort must be connected before board power-on. External monitor should support 1920x1080 resolution.
 * Attach iVeia Ozzy FMC for zcu102_ozzy-* targets. Refer to https://support.iveia.com/ for more detailed guide about usage of iVeia Ozzy FMC
 * Power on the board
 * If after booting you see only Android home screen background without other UI elements (like Status Bar, Home button, etc), then MALI libraries with a workaround for ES1 silicon should be used. Open serial debug console and perform the following to install libraries:
