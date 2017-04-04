@@ -80,7 +80,7 @@ $ chmod a+x ~/bin/repo
     $ lunch zcu102-eng
     ```
 
-* The following lunch targets are supported (zcu102-* targets use DisplayPort as display output, zcu102_ozzy-* targets use external LVDS LCD attached via FMC board as display output):
+* The following lunch targets are supported (zcu102-* and ultrazed_eg_iocc-* targets use DisplayPort as display output, zcu102_ozzy-* targets use external LVDS LCD attached via FMC board as display output):
 
     | Target               | Description |
     |----------------------|-------------|
@@ -89,7 +89,7 @@ $ chmod a+x ~/bin/repo
     | zcu102_ozzy-eng | Development configuration of Android for ZCU102 with iVeia Ozzy FMC board |
     | zcu102_ozzy-userdebug | Production version of Android for ZCU102 board with iVeia Ozzy FMC with root access and debuggability |
     | ultrazed_eg_iocc-eng | Development configuration of Android for Avnet UltraZed-EG SoM with IO Carrier Card |
-    | ultrazed_eg_iocc-eng | Production version of Android for Avnet UltraZed-EG SoM with IO Carrier Card with root access and debuggability |
+    | ultrazed_eg_iocc-userdebug | Production version of Android for Avnet UltraZed-EG SoM with IO Carrier Card with root access and debuggability |
 
 * Build the code:
 
