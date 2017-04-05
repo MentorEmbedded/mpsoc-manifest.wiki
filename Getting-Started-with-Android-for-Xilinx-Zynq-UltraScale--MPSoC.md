@@ -106,9 +106,30 @@ $ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu102
 ```
 
 # Running the Build
+## Xilinx ZCU102
 * Set boot mode of the board to "SD Boot". Insert SD card to the board.
 * Connect external monitor using DisplayPort for zcu102-* and ultrazed_eg_iocc-* targets. Please note that DisplayPort must be connected before board power-on. External monitor should support 1920x1080 resolution.
 * Attach iVeia Ozzy FMC for zcu102_ozzy-* targets. Refer to https://support.iveia.com/ for more detailed guide about usage of iVeia Ozzy FMC
+* Power on the board
+* If after booting you see only Android home screen background without other UI elements (like Status Bar, Home button, etc), then MALI libraries with a workaround for ES1 silicon should be used. Open serial debug console and perform the following to install libraries:
+
+    ```
+    $ su
+    $ stop
+    $ mount -o remount,rw /system
+    $ mv /system/lib/egl/libGLES_mali.so_es1 /system/lib/egl/libGLES_mali.so
+    $ mv /system/lib64/egl/libGLES_mali.so_es1 /system/lib64/egl/libGLES_mali.so
+    $ sync
+    $ mount -o remount,ro /system
+    $ start
+    ```
+## Avnet UltraZed-EG with IOCC
+* Install SoM on IOCC. Check official UltraZed-EG documentation for details.
+* Use J11 to connect to USB Serial debug console. Check official UltraZed-EG documentation for details.
+* Set boot mode of the board to "SD Boot" - on SoM set SW2[1-4] to OFF-ON-OFF-ON. 
+* Insert SD card to the board.
+* Connect external monitor using DisplayPort. Please note that DisplayPort must be connected before board power-on. External monitor should support 1920x1080 resolution.
+* Make sure that the following jumpers are set on IOCC - J1[2:3], J2[2:3], JP1 OFF.
 * Power on the board
 * If after booting you see only Android home screen background without other UI elements (like Status Bar, Home button, etc), then MALI libraries with a workaround for ES1 silicon should be used. Open serial debug console and perform the following to install libraries:
 
