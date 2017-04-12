@@ -1,11 +1,21 @@
 # Introduction
 Welcome to the supporting documentation for Mentor Embedded Android on Xilinx Zynq UltraScale+ MPSoC platform. This page provides brief instructions on how to build and run Android on Xilinx Zynq UltraScale+ MPSoC boards. For more detailed information about this release and other Mentor Embedded offerings for Xilinx Zynq UltraScale+ MPSoC please check https://www.mentor.com/embedded-software/semiconductors/xilinx/ultrascale
 # Initializing Build Environment
-Please follow [AOSP: Establishing a Build Environment](https://source.android.com/source/initializing.html#setting-up-a-linux-build-environment) to initialize build environment depending on your build host and version of the Android you want to build. Please note that builds are tested with 64-bit Ubuntu LTS 14.04 hosts.
+## Installing JDK
+Please check [AOSP: Installing the JDK](https://source.android.com/source/initializing#installing-the-jdk) and [AOSP: JDK Requirements](https://source.android.com/source/requirements#jdk) for the detailed instructions to install proper version of the JDK. Please use OpenJDK 7 to build Android 6. On Ubuntu LTS 14.04 it can be installed with:
+
+`$ sudo apt-get install openjdk-7-jdk` 
+
+## Installing packages
+Please follow [AOSP: Installing Required Packages](https://source.android.com/source/initializing#installing-required-packages-ubuntu-1404) to initialize build environment depending on your build host. Please note that builds are tested with 64-bit Ubuntu LTS 14.04 hosts. For the Ubuntu LTS 14.04 the following packages are required:
+
+`$ sudo apt-get install git-core gnupg flex bison gperf build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev ccache libgl1-mesa-dev libxml2-utils xsltproc unzip`
+
 In addition to the packages from the AOSP guide, please install the following for the SD card initialization scripts:               
     
 `$ sudo apt-get install dosfstools e2fsprogs parted`
-    
+
+
 # Downloading the Source
 ## Installing Repo
 ```
