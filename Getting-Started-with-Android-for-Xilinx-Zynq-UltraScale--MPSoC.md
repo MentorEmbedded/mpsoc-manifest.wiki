@@ -118,7 +118,9 @@ $ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu102
 # Running the Build
 ## Xilinx ZCU102
 * Set boot mode of the board to "SD Boot". Insert SD card to the board.
-* Connect external monitor using DisplayPort for zcu102-* and ultrazed_eg_iocc-* targets. Please note that DisplayPort must be connected before board power-on. External monitor should support 1920x1080 resolution.
+* Connect external monitor using DisplayPort for zcu102-*. Please note that DisplayPort must be connected before board power-on. External monitor should support 1920x1080 resolution.
+* Connect USB mouse (and optionally USB keyboard) as shown below:
+![ZCU102](http://www.wiki.xilinx.com/file/view/base-trd-2016-3-board-setup.png/602660656/777x568/base-trd-2016-3-board-setup.png)
 * Attach iVeia Ozzy FMC for zcu102_ozzy-* targets. Refer to https://support.iveia.com/ for more detailed guide about usage of iVeia Ozzy FMC
 * Power on the board
 * If after booting you see only Android home screen background without other UI elements (like Status Bar, Home button, etc), then MALI libraries with a workaround for ES1 silicon should be used. Open serial debug console and perform the following to install libraries:
