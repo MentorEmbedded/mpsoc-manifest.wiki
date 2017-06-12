@@ -1,5 +1,5 @@
 # Introduction
-Welcome to the supporting documentation for Mentor Embedded Android on Xilinx Zynq UltraScale+ MPSoC platform. This page provides brief instructions on how to build and run Android on Xilinx Zynq UltraScale+ MPSoC boards. For more detailed information about this release and other Mentor Embedded offerings for Xilinx Zynq UltraScale+ MPSoC please check https://www.mentor.com/embedded-software/semiconductors/xilinx/ultrascale
+Welcome to the supporting documentation for Mentor Embedded Android on Xilinx Zynq UltraScale+ MPSoC platform. This page provides brief instructions on how to build and run Android 6 on Xilinx Zynq UltraScale+ MPSoC boards. For more detailed information about this release and other Mentor Embedded offerings for Xilinx Zynq UltraScale+ MPSoC please check https://www.mentor.com/embedded-software/semiconductors/xilinx/ultrascale
 # Initializing Build Environment
 ## Installing JDK
 Please check [AOSP: Installing the JDK](https://source.android.com/source/initializing#installing-the-jdk) and [AOSP: JDK Requirements](https://source.android.com/source/requirements#jdk) for the detailed instructions to install proper version of the JDK. Please use OpenJDK 7 to build Android 6. On Ubuntu LTS 14.04 it can be installed with:
