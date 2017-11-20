@@ -97,6 +97,8 @@ $ chmod a+x ~/bin/repo
     |----------------------|-------------|
     | ultrazed_eg_iocc-eng | Development configuration of Android for Avnet UltraZed-EG SoM with IO Carrier Card |
     | ultrazed_eg_iocc-userdebug | Production version of Android for Avnet UltraZed-EG SoM with IO Carrier Card with root access and debuggability |
+    | zcu106-eng | Development configuration of Android for Xilinx ZCU106 |
+    | zcu106-userdebug | Production version of Android for Xilinx ZCU106 board with root access and debuggability |
 
 * Build the code:
 
@@ -105,11 +107,13 @@ $ chmod a+x ~/bin/repo
    ```
 
 # Preparing SD Card
-Run the following script to prepare bootable SD card. Use path to your SD card instead of **/dev/mmcblk0**. Use **ultrazed_eg_iocc** as a second argument to specify which product subfolder in **out/target/product/** to use. Use third argument to specify silicon revision of the SoC on the board. Default is "es1".
+Run the following script to prepare bootable SD card. Use path to your SD card instead of **/dev/mmcblk0**. Use **ultrazed_eg_iocc** or **zcu106** as a second argument to specify which product subfolder in **out/target/product/** to use. Use third argument to specify silicon revision of the SoC on the board. Default is "es1". "es2" must be specified for **zcu106**
 
 ```
 $ cd WORKING_DIRECTORY
 $ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 ultrazed_eg_iocc es1
+or
+$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106 es2
 ```
 
 # Running the Build
@@ -120,4 +124,12 @@ $ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 ultrazed_eg_iocc es
 * Insert SD card to the board.
 * Connect external monitor using DisplayPort. Please note that DisplayPort must be connected before board power-on. External monitor should support 1920x1080 resolution.
 * Make sure that the following jumpers are set on IOCC - J1[2:3], J2[2:3], JP1 OFF.
+* Power on the board
+## Xilinx ZCU106
+* Use default ZCU106 User Guide as a reference for switches and connectors location - https://www.xilinx.com/support/documentation/boards_and_kits/zcu102/ug1182-zcu102-eval-bd.pdf
+* Set boot mode of the board to "SD Boot" - set SW6[4:1] to [off, off, off, on] 
+* Use J83 to connect to USB Serial debug console. Check official ZCU106 User Guide for details.
+* Insert SD card to the board.
+* Connect external monitor using DisplayPort. Please note that DisplayPort must be connected before board power-on. External monitor should support 1920x1080 resolution.
+* Connect USB mouse and USB keyboard using USB hub to the J96
 * Power on the board
