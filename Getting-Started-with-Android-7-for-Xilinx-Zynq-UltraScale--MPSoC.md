@@ -63,7 +63,7 @@ $ chmod a+x ~/bin/repo
 * Run:
 
     ```
-    $ mkdir -p tmp_mali && tar -xf mali-400-userspace.tar -C ./tmp_mali && mkdir -p vendor/xilinx/zynqmp/proprietary && cp -r tmp_mali/Android/android-6.0.1/MALI-userspace/r6p2-01rel0/* vendor/xilinx/zynqmp/proprietary/ && rm -rf tmp_mali/
+    $ mkdir -p tmp_mali && tar -xf mali-400-userspace.tar -C ./tmp_mali && mkdir -p vendor/xilinx/zynqmp/proprietary && cp -r  tmp_mali/mali/Android/android-7/MALI-userspace/r7p0-00rel0/*  vendor/xilinx/zynqmp/proprietary/ && rm -rf tmp_mali/
     ```
 
 * You should have the following files after that:
@@ -72,10 +72,8 @@ $ chmod a+x ~/bin/repo
     $ tree vendor/xilinx/zynqmp/proprietary/
     vendor/xilinx/zynqmp/proprietary/
     ├── lib64
-    │   ├── libGLES_mali.so
-    │   └── libGLES_mali.so_es1
-    ├── libGLES_mali.so
-    └── libGLES_mali.so_es1
+    │   └── libGLES_mali.so
+    └── libGLES_mali.so
     ```
 
 # Build the code
