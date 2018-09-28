@@ -49,7 +49,7 @@ $ chmod a+x ~/bin/repo
 
     | Branch               | Description |
     |----------------------|:-----------:|
-    | zynqmp-android_8 | Android 7 based on android-8.1.0_r23 AOSP tag |
+    | zynqmp-android_8 | Android 8 based on android-8.1.0_r23 AOSP tag |
 
 * Pull down the source tree:
 
