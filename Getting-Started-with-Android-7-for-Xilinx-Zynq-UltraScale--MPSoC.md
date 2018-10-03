@@ -93,6 +93,8 @@ $ chmod a+x ~/bin/repo
 
     | Target               | Description |
     |----------------------|-------------|
+    | zcu102-eng | Development configuration of Android for Xilinx ZCU102 |
+    | zcu102-userdebug | Production version of Android for Xilinx ZCU102 board with root access and debuggability |
     | ultrazed_eg_iocc-eng | Development configuration of Android for Avnet UltraZed-EG SoM with IO Carrier Card |
     | ultrazed_eg_iocc-userdebug | Production version of Android for Avnet UltraZed-EG SoM with IO Carrier Card with root access and debuggability |
     | zcu106-eng | Development configuration of Android for Xilinx ZCU106 |
@@ -105,16 +107,24 @@ $ chmod a+x ~/bin/repo
    ```
 
 # Preparing SD Card
-Run the following script to prepare bootable SD card. Use path to your SD card instead of **/dev/mmcblk0**. Use **ultrazed_eg_iocc** or **zcu106** as a second argument to specify which product subfolder in **out/target/product/** to use. Use third argument to specify silicon revision of the SoC on the board. Default is "es1". "es2" must be specified for **zcu106**
+Run the following script to prepare bootable SD card. Use path to your SD card instead of **/dev/mmcblk0**. Use, **zcu102**, **ultrazed_eg_iocc** or **zcu106** as a second argument to specify which product subfolder in **out/target/product/** to use. Use third argument to specify silicon revision of the SoC on the board. Default is "es1". "es2" must be specified for **zcu106** and **zcu102**
 
 ```
 $ cd WORKING_DIRECTORY
 $ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 ultrazed_eg_iocc es1
 or
 $ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106 es2
+or
+$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu102 es2
 ```
 
 # Running the Build
+## Xilinx ZCU102
+* Set boot mode of the board to "SD Boot". Insert SD card to the board.
+* Connect external monitor using DisplayPort. Please note that DisplayPort must be connected before board power-on.
+* Connect USB mouse (and optionally USB keyboard) as shown below:
+![ZCU102](http://www.wiki.xilinx.com/file/view/base-trd-2016-3-board-setup.png/602660656/777x568/base-trd-2016-3-board-setup.png)
+* Power on the board
 ## Avnet UltraZed-EG with IOCC
 * Install SoM on IOCC. Check official UltraZed-EG documentation for details.
 * Use J11 to connect to USB Serial debug console. Check official UltraZed-EG documentation for details.
