@@ -107,15 +107,15 @@ $ chmod a+x ~/bin/repo
    ```
 
 # Preparing SD Card
-Run the following script to prepare bootable SD card. Use path to your SD card instead of **/dev/mmcblk0**. Use **zcu106_vcu**, **zcu106** or **zcu102** as a second argument to specify which product subfolder in **out/target/product/** to use. Third argument must be "es2"
+Run the following script to prepare bootable SD card. Use path to your SD card instead of **/dev/mmcblk0**. Use **zcu106_vcu**, **zcu106** or **zcu102** as a second argument to specify which product subfolder in **out/target/product/** to use.
 
 ```
 $ cd WORKING_DIRECTORY
-$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106_vcu es2
+$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106_vcu 
 or
-$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106 es2
+$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106 
 or
-$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu102 es2
+$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu102 
 ```
 
 # Running the Build
@@ -123,7 +123,7 @@ $ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu102 es2
 * Set boot mode of the board to "SD Boot". Insert SD card to the board.
 * Connect external monitor using DisplayPort. Please note that DisplayPort must be connected before board power-on.
 * Connect USB mouse (and optionally USB keyboard) as shown below:
-![ZCU102](http://www.wiki.xilinx.com/file/view/base-trd-2016-3-board-setup.png/602660656/777x568/base-trd-2016-3-board-setup.png)
+![ZCU102](https://xilinx-wiki.atlassian.net/wiki/download/attachments/18841989/base-trd-2016-3-board-setup.png?version=1&modificationDate=1536675743805&cacheVersion=1&api=v2)
 * Power on the board
 ## Xilinx ZCU106
 * Use default ZCU106 User Guide as a reference for switches and connectors location - https://www.xilinx.com/support/documentation/boards_and_kits/zcu102/ug1182-zcu102-eval-bd.pdf
