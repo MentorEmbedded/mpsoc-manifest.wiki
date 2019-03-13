@@ -43,13 +43,17 @@ $ chmod a+x ~/bin/repo
 * Initialize repo client with URL for the manifest and branch specified:
 
     ```
-    $ repo init -u git://github.com/MentorEmbedded/mpsoc-manifest.git -b zynqmp-android_8 
+    $ repo init -u git://github.com/MentorEmbedded/mpsoc-manifest.git -b zynqmp-android_8 -m release_android-8_xilinx-v2018.1.xml
     ```
 * The following branches are available to use with the "-b" flag:
 
     | Branch               | Description |
     |----------------------|:-----------:|
     | zynqmp-android_8 | Android 8 based on android-8.1.0_r23 AOSP tag |
+
+* default.xml is development version of manifest and tracks latest changes
+
+* release_android-8_xilinx-v2018.1.xml is stable manifest for release based on Xilinx SW/SDK v2018.1
 
 * Pull down the source tree:
 
@@ -111,11 +115,11 @@ Run the following script to prepare bootable SD card. Use path to your SD card i
 
 ```
 $ cd WORKING_DIRECTORY
-$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106_vcu 
+$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106_vcu es2
 or
-$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106 
+$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106 es2
 or
-$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu102 
+$ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu102 es2
 ```
 
 # Running the Build
