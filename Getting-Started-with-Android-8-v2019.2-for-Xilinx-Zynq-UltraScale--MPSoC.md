@@ -106,12 +106,6 @@ $ sudo device/xilinx/common/scripts/mksdcard.sh /dev/mmcblk0 zcu106_vcu es2
 ```
 
 # Running the Build
-## Xilinx ZCU102
-* Set boot mode of the board to "SD Boot". Insert SD card to the board.
-* Connect external monitor using DisplayPort. Please note that DisplayPort must be connected before board power-on.
-* Connect USB mouse (and optionally USB keyboard) as shown below:
-![ZCU102](https://xilinx-wiki.atlassian.net/wiki/download/attachments/18841989/base-trd-2016-3-board-setup.png?version=1&modificationDate=1536675743805&cacheVersion=1&api=v2)
-* Power on the board
 ## Xilinx ZCU106
 * Use default ZCU106 User Guide as a reference for switches and connectors location - https://www.xilinx.com/support/documentation/boards_and_kits/zcu102/ug1182-zcu102-eval-bd.pdf
 * Set boot mode of the board to "SD Boot" - set SW6[4:1] to [off, off, off, on] 
